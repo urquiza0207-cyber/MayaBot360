@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MayaBot360 - Métricas</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <h1>Métricas de MayaBot360</h1>
+    <p><strong>Clientes atendidos:</strong> {{ data.clientes_atendidos }}</p>
+
+    <canvas id="intencionesChart" width="400" height="200"></canvas>
+
+    <script>
+        const ctx = document.getElementById('intencionesChart').getContext('2d');
+        const chart = new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: {{ data.intenciones.keys()|list }},
+                datasets: [{
+                    label: 'Intenciones detectadas',
+                    data: {{ data.intenciones.values()|list }},
+                    backgroundColor: 'rgba(54, 162, 235, 0.6)'
+                }]
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "clientes_atendidos": 5,
+  "intenciones": {
+    "retiro": 5
+  },
+  "historial": [
+    {
+      "intent": "retiro",
+      "timestamp": "2025-10-05T17:04:10.383921"
+    },
+    {
+      "intent": "retiro",
+      "timestamp": "2025-10-05T17:34:14.889848"
+    },
+    {
+      "intent": "retiro",
+      "timestamp": "2025-10-05T18:02:40.018994"
+    },
+    {
+      "intent": "retiro",
+      "timestamp": "2025-10-05T18:11:41.609356"
+    }
+  ]
+}
